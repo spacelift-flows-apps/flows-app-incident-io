@@ -4,6 +4,7 @@ const privateIncidentMembershipGrantedV1Subscription: AppBlock = {
   name: "Private Incident - Membership Granted V1",
   description: `This webhook is emitted whenever a user is given access to a private incident.`,
   category: "Webhook Receivers",
+  entrypoint: true,
 
   async onInternalMessage(input) {
     const event = input.message.body;

@@ -4,6 +4,7 @@ const publicIncidentFollowUpUpdatedV1Subscription: AppBlock = {
   name: "Public Incident - Follow Up Updated V1",
   description: `This webhook is emitted whenever a follow-up is updated.`,
   category: "Webhook Receivers",
+  entrypoint: true,
 
   async onInternalMessage(input) {
     const event = input.message.body;

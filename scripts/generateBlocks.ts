@@ -782,6 +782,7 @@ const ${blockName}: AppBlock = {
   name: "${humanName}",
   description: \`${this.escapeDescription(description)}\`,
   category: "Webhook Receivers",
+  entrypoint: true,
 
   async onInternalMessage(input) {
     const event = input.message.body;
