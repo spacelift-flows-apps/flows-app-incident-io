@@ -4,6 +4,7 @@ const publicIncidentIncidentStatusUpdatedV2Subscription: AppBlock = {
   name: "Public Incident - Incident Status Updated V2",
   description: `This webhook is emitted whenever an incident's status changes.`,
   category: "Webhook Receivers",
+  entrypoint: true,
 
   async onInternalMessage(input) {
     const event = input.message.body;

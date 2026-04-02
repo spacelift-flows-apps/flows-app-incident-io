@@ -4,6 +4,7 @@ const privateIncidentIncidentCreatedV2Subscription: AppBlock = {
   name: "Private Incident - Incident Created V2",
   description: `This webhook is emitted whenever a new private incident is created.`,
   category: "Webhook Receivers",
+  entrypoint: true,
 
   async onInternalMessage(input) {
     const event = input.message.body;
